@@ -11,12 +11,23 @@ Her current university affiliation is with Technische Universität Berlin (TU Be
 
 # Research interests
 
+The best words to summarize my overall research field are applied algebra and algebraic analysis. The mathematical construction I am studying most algebraically, analytically and geometrically is iterated Stieltjes integrals. I feel very close to the Algebraic Statistics, Rough Analysis, Real Algebraic Geometry and Toric Geometry research communities, though I see myself more interdisciplinary between them.
+
+My active research directions are
+
 * The intersection of algebra, geometry, probability/statistics and analysis.
-* Algebraic geometry of paths.
-* Iterated-integral signatures, rough paths and regularity structures.
+* The algebraic geometry of paths.
+* Iterated-integral signatures and rough paths.
 * Algebraic tools in statistics, stochastic analysis and mathematical physics.
-* Machine learning and data science.
+* Real algebra, semialgebraic geometry and toric geometry.
+* Hopf algebras and non-associative algebras. 
+
+Furthermore, I am always interested in, but far from an expert in
+
 * Category theory and operads.
+* Polyhedra and discrete geometry.
+* Iterated-sums signatures.
+* Machine learning.
 
 # Students
 
